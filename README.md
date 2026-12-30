@@ -23,7 +23,7 @@ codex mcp add mint-library --url https://mcp.mint.gg/mcp/library               #
 
 VS Code (`.vscode/mcp.json`): `{ "servers": { "mint-library": { "type": "http", "url": "https://mcp.mint.gg/mcp/library" } } }`
 
-Using Claude web or Desktop? [Add Mint Free 3D Models to Claude in 1 click](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary).
+Using Claude web or Desktop? [Add Mint Free 3D Models to Claude](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary) (choose **Continue**, then **Connect** if shown).
 
 ### Try a search and 3D preview
 
