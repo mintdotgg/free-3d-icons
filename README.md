@@ -10,9 +10,28 @@
 - **All of them:** **Code > Download ZIP**, or `git clone --depth 1 https://github.com/mintdotgg/free-3d-icons`.
 - **Larger and square:** `https://mint.gg/paper-files/dec6740/<name>.webp` has 1024 x 1024 pixels (clay icons 512 x 512).
 - **For programs:** [index.json](index.json) has the name, look, theme, other words, size and maker of every picture. `"light": true` means that it needs a colored ground.
-- **In Claude:** the plugin *3D Icons & Clip Art* picks the right ones and puts them into your page or slides: `/plugin install mint-3d-icons --marketplace mintdotgg/claude-plugins`.
+- **In Claude:** search **Plugins** for *3D Icons & Clip Art* in Claude web/Desktop, or in Claude Code run `/plugin marketplace add mintdotgg/claude-plugins` then `/plugin install mint-3d-icons@mint-claude-plugins`.
 
-Many of the things are 3D models, too: search [mint.gg/free-3d-models](https://mint.gg/free-3d-models) for GLB files.
+## Use with an AI assistant (free MCP, no account)
+
+Many of these icons are rendered from free CC0 3D models (GLB) on [mint.gg/free-3d-models](https://mint.gg/free-3d-models). Connect Mint’s free MCP server `https://mcp.mint.gg/mcp/library` to search models, preview them in 3D, and get direct GLB download links—no account or API key required:
+
+```bash
+claude mcp add --transport http mint-library https://mcp.mint.gg/mcp/library   # Claude Code
+codex mcp add mint-library --url https://mcp.mint.gg/mcp/library               # Codex
+```
+
+VS Code (`.vscode/mcp.json`): `{ "servers": { "mint-library": { "type": "http", "url": "https://mcp.mint.gg/mcp/library" } } }`
+
+Using Claude web or Desktop? [Add Mint Free 3D Models to Claude in 1 click](https://claude.ai/customize/connectors?modal=add-custom-connector&connectorName=Mint+Free+3D+Models&connectorUrl=https%3A%2F%2Fmcp.mint.gg%2Fmcp%2Flibrary).
+
+### Try a search and 3D preview
+
+Ask your assistant: *“Find a treasure chest 3D model, preview it in 3D, and give me the GLB.”*
+
+1. Call `search_free_3d_models` with `{"query":"treasure chest","limit":3}`.
+2. Call `show_free_3d_model` with `{"slug":"treasure-chest"}` to open the interactive 3D viewer.
+3. Use the result’s `glbUrl` for the 3D file, `pageUrl` (`https://mint.gg/free-3d-models/treasure-chest`) to share in chat, or [png/treasure-chest.png](png/treasure-chest.png) for a transparent 2D icon.
 
 ## Low-poly
 
